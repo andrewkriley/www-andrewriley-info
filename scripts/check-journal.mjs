@@ -46,3 +46,6 @@ console.log(`Validated ${posts.length} LinkedIn source references and ${referenc
 
 assert.ok(Object.values(counts).every(count => count > 0), "Empty topic category");
 console.log("Reviewed topic coverage:", counts);
+
+const bcp = posts.find(post => post.slug === "linkedin-7527278885919633408");
+assert.match(bcp.editorialNote, /LiteLLM handles model calls and OpenWork handles tool calls/);

@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import sharp from "sharp";
+import { linkedInExcerpt } from "./linkedin-excerpt.mjs";
 
 const topicLabels = JSON.parse(await fs.readFile(new URL("../src/data/journal-topics.json", import.meta.url), "utf8"));
 
@@ -41,7 +42,7 @@ for (const entry of archive.posts) {
   }
   const opening = entry.text.split(/\n/).find(line => line.trim()).trim();
   const title = opening.length > 110 ? `${opening.slice(0, 107).replace(/\s+\S*$/, "")}…` : opening;
-  posts.set(entry.urn, { slug, title, description: entry.text.replace(/\s+/g, " ").slice(0, 180), date, dateSource: "LinkedIn publication ID timestamp", sourceUrn: entry.urn, sourceUrl: `https://www.linkedin.com/feed/update/${entry.urn}/`, authorUrl: profile, importedAt: archive.capturedAt, text: entry.text, images, topics });
+  posts.set(entry.urn, { slug, title, description: linkedInExcerpt(entry.text), date, dateSource: "LinkedIn publication ID timestamp", sourceUrn: entry.urn, sourceUrl: `https://www.linkedin.com/feed/update/${entry.urn}/`, authorUrl: profile, importedAt: archive.capturedAt, text: entry.text, images, topics });
   added++;
 }
 await fs.writeFile(outputFile, JSON.stringify([...posts.values()].sort((a, b) => b.date.localeCompare(a.date)), null, 2) + "\n");
