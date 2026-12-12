@@ -22,6 +22,7 @@ export type Post = {
   sourceUrl?: string;
   sourceUrn?: string;
   plainText?: boolean;
+  editorialNote?: string;
   images?: { src: string; alt: string; width: number; height: number }[];
 };
 
@@ -96,6 +97,7 @@ export function getAllPosts(): Post[] {
     sourceUrl: post.sourceUrl,
     sourceUrn: post.sourceUrn,
     plainText: true,
+    editorialNote: post.editorialNote,
     images: post.images,
   }));
   return [...journalPosts, ...importedPosts].sort(

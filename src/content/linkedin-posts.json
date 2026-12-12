@@ -2,7 +2,7 @@
   {
     "slug": "linkedin-7528413112895705089",
     "title": "I’ve been playing around with vLLM Semantic Router on an RTX 4070 Ti, routing requests to existing models…",
-    "description": "I’ve been playing around with vLLM Semantic Router on an RTX 4070 Ti, routing requests to existing models through LiteLLM. The first version was a bit too keen to use the larger mo",
+    "description": "I’ve been playing around with vLLM Semantic Router on an RTX 4070 Ti, routing requests to existing models through LiteLLM.",
     "date": "2026-11-17T11:05:57.266Z",
     "dateSource": "LinkedIn publication ID timestamp",
     "sourceUrn": "urn:li:activity:7528413112895705089",
@@ -26,7 +26,7 @@
   {
     "slug": "linkedin-7527850040984481792",
     "title": "100K tokens every 30mins adds up  ~25 million tokens.",
-    "description": "100K tokens every 30mins adds up ~25 million tokens. Between Nov 9th and 16th 2026, I ran a routine patrol checking network connectivity every 30min. You could call that an 'agent'",
+    "description": "100K tokens every 30mins adds up ~25 million tokens. Between Nov 9th and 16th 2026, I ran a routine patrol checking network connectivity every 30min.",
     "date": "2026-11-15T21:48:30.461Z",
     "dateSource": "LinkedIn publication ID timestamp",
     "sourceUrn": "urn:li:activity:7527850040984481792",
@@ -50,7 +50,7 @@
   {
     "slug": "linkedin-7527278885919633408",
     "title": "BCP for AI ?",
-    "description": "BCP for AI ? I spent twelve weeks building a personal agent stack across four harnesses. About 1,300 commits and ~600 signed GitLab releases. It started in Claude. Then Cursor beca",
+    "description": "BCP for AI ? I spent twelve weeks building a personal agent stack across four harnesses. About 1,300 commits and ~600 signed GitLab releases. It started in Claude.",
     "date": "2026-11-14T07:58:56.482Z",
     "dateSource": "LinkedIn publication ID timestamp",
     "sourceUrn": "urn:li:activity:7527278885919633408",
@@ -62,12 +62,13 @@
     "topics": [
       "ai",
       "software-development"
-    ]
+    ],
+    "editorialNote": "LiteLLM handles model calls and OpenWork handles tool calls. The original post below reverses their roles."
   },
   {
     "slug": "linkedin-7526438556895080448",
     "title": "Teamwork makes the dream work - and we had a dream.",
-    "description": "Teamwork makes the dream work - and we had a dream. \"Bring AI augmented creativity to enterprise governance, make it real.\" Cisco Live APJC's first Enterprise AI Builders program w",
+    "description": "Teamwork makes the dream work - and we had a dream. \"Bring AI augmented creativity to enterprise governance, make it real.\"",
     "date": "2026-11-12T00:19:46.430Z",
     "dateSource": "LinkedIn publication ID timestamp",
     "sourceUrn": "urn:li:activity:7526438556895080448",
@@ -109,7 +110,7 @@
   {
     "slug": "linkedin-7526430068152250368",
     "title": "Optimising your coding agents starts with #splunk #observability",
-    "description": "Optimising your coding agents starts with #splunk #observability Daniel Peluso helping our #ciscoliveapjc Enterprise AI Builders track their tokens and build without blindfolds. Jo",
+    "description": "Optimising your coding agents starts with #splunk #observability Daniel Peluso helping our #ciscoliveapjc Enterprise AI Builders track their tokens and build without blindfolds.",
     "date": "2026-11-11T23:46:02.556Z",
     "dateSource": "LinkedIn publication ID timestamp",
     "sourceUrn": "urn:li:activity:7526430068152250368",

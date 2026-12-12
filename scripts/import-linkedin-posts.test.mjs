@@ -57,3 +57,18 @@ for (const topics of [undefined, [], ["AI"], ["unknown-topic"], [null]]) {
     assert.equal(fs.existsSync(path.join(f.directory, "src/content/linkedin-posts.json")), false);
   });
 }
+
+for (const [text, expected] of [
+  ["a".repeat(180), "a".repeat(180)],
+  ["word ".repeat(35) + "unfinished", "word ".repeat(35).trim() + "…"],
+  ["a".repeat(179) + " more", "a".repeat(179) + "…"],
+  ["😀".repeat(100), "😀".repeat(89) + "…"],
+]) {
+  test(`excerpt respects word and Unicode boundaries for ${text.length} characters`, () => {
+    const f = fixture({ ...post, text });
+    assert.equal(f.run().status, 0);
+    const [result] = JSON.parse(fs.readFileSync(path.join(f.directory, "src/content/linkedin-posts.json"), "utf8"));
+    assert.equal(result.description, expected);
+    assert.equal(result.text, text);
+  });
+}
